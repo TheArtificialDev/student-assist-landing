@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coming Soon</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: #f5f6fa;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      overflow: hidden;
+    }
+      .heading {
+        position: absolute;
+        top: 3vh;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 2.2rem;
+        font-weight: 600;
+        color: #222;
+        letter-spacing: 0.05em;
+        opacity: 0.9;
+      }
+      .footer {
+        position: absolute;
+        bottom: 2vh;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        font-size: 0.95rem;
+        color: #888;
+        opacity: 0.7;
+        letter-spacing: 0.03em;
+      }
+    .coming-soon {
+      font-size: 3rem;
+      color: #222;
+      letter-spacing: 0.1em;
+      position: relative;
+      animation: fadeInUp 1.2s cubic-bezier(.68,-0.55,.27,1.55) forwards;
+      opacity: 0;
+    }
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .dot {
+      display: inline-block;
+      width: 0.5em;
+      height: 0.5em;
+      border-radius: 50%;
+      background: #222;
+      margin-left: 0.2em;
+      opacity: 0.5;
+      animation: blink 1.2s infinite alternate;
+    }
+    .dot:nth-child(2) { animation-delay: 0.2s; }
+    .dot:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes blink {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="heading">Student Assist</div>
+  <div class="coming-soon">
+    coming soon<span class="dot"></span><span class="dot"></span><span class="dot"></span>
+  </div>
+  <div class="footer">by The KP Company</div>
+</body>
+</html>
